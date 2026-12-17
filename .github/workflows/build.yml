@@ -34,7 +34,7 @@ jobs:
     steps:
       # the build is fully handled by the reusable github action
       - name: Build Custom Image
-        uses: blue-build/github-action@fb86c457fd3d0e13d5e9c1875c6305cf28b09234
+        uses: blue-build/github-action@cd59e39f9f0d64b4db00d337e097e26cf2fa3e2f
         with:
           recipe: ${{ matrix.recipe }}
           cosign_private_key: ${{ secrets.SIGNING_SECRET }}
